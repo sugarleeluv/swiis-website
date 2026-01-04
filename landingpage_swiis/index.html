@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWIIS - Smart Waste Integrated Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#home" class="nav-logo logo-container">
+                    <img src="assets/logo.png" alt="SWIIS" class="logo-img">
+                </a>
+            </div>
+
+            <div class="nav-center">
+                <ul class="nav-menu">
+                    <li><a href="#products" data-i18n="nav.products">Product</a></li>
+                    <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                    <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <button class="lang-toggle" id="langToggle">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                            <line x1="4" y1="22" x2="4" y2="15"></line>
+                        </svg>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button class="lang-option active" data-lang="en">
+                            <span class="lang-flag">🇬🇧</span>
+                            <span class="lang-name">English</span>
+                            <span class="lang-code">EN</span>
+                        </button>
+                        <button class="lang-option" data-lang="id">
+                            <span class="lang-flag">🇮🇩</span>
+                            <span class="lang-name">Bahasa Indonesia</span>
+                            <span class="lang-code">ID</span>
+                        </button>
+                        <button class="lang-option" data-lang="zh">
+                            <span class="lang-flag">🇨🇳</span>
+                            <span class="lang-name">中文</span>
+                            <span class="lang-code">CN</span>
+                        </button>
+                    </div>
+                </div>
+
+
+                <a href="#contact" class="btn-nav-cta" data-i18n="nav.contact">Contact</a>
+
+
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line" data-i18n="hero.title1">Smart Waste Intelligence</span>
+                    <span class="title-line" data-i18n="hero.title2">Integrated System</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Revolusi Pengelolaan Sampah dengan Teknologi AI untuk
+                    Masa Depan yang Lebih Bersih</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-i18n="hero.contact">Hubungi Kami</a>
+                    <a href="about.html" class="btn btn-secondary" data-i18n="hero.learn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-animation">
+                <div class="smart-bin-container">
+                    <div class="smart-bin">
+                        <div class="bin-top"></div>
+                        <div class="bin-body">
+                            <div class="bin-screen">
+                                <div class="screen-content">
+                                    <div class="waste-item organic"></div>
+                                    <div class="waste-item recyclable"></div>
+                                    <div class="waste-item general"></div>
+                                </div>
+                            </div>
+                            <div class="bin-compartments">
+                                <div class="compartment organic-comp"></div>
+                                <div class="compartment recyclable-comp"></div>
+                                <div class="compartment general-comp"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="particles">
+                        <div class="particle"></div>
+                        <div class="particle"></div>
+                        <div class="particle"></div>
+                        <div class="particle"></div>
+                        <div class="particle"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Waste Intelligence Section -->
+    <section class="waste-intelligence">
+        <div class="container">
+            <div class="intelligence-content">
+                <h2 class="intelligence-title" data-i18n="intelligence.title">Waste Intelligence for the Future</h2>
+                <p class="intelligence-subtitle" data-i18n="intelligence.subtitle">SWIIS transforms waste into
+                    structured intelligence through AI-driven systems and real-time data enabling smarter operations and
+                    measurable sustainability impact.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Product Ecosystem Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="products.title">SWIIS Product Ecosystem</h2>
+            <p class="section-subtitle" data-i18n="products.subtitle">One integrated ecosystem. Built for real-world
+                operations.</p>
+            <div class="product-ecosystem-grid">
+                <!-- Card 1: Machine -->
+                <div class="product-eco-card">
+                    <div class="eco-img-wrapper">
+                        <img src="images/swiis_machine_iso.jpg" alt="SWIIS Machine">
+                    </div>
+                    <h3>SWIIS Machine</h3>
+                    <p>A smart waste management machine powered by IoT sensors that collects real-time operational data,
+                        including waste volume, capacity levels, and disposal activity.</p>
+                </div>
+
+                <!-- Card 2: Dashboard -->
+                <div class="product-eco-card">
+                    <div class="eco-img-wrapper">
+                        <img src="images/dashboard_mockup.png" alt="SWIIS Dashboard">
+                    </div>
+                    <h3>SWIIS Dashboard</h3>
+                    <p>A centralized data visualization platform that provides real-time monitoring, performance
+                        analytics,
+                        historical trends, and decision-support insights for management.</p>
+                </div>
+
+                <!-- Card 3: Mobile App -->
+                <div class="product-eco-card">
+                    <div class="eco-img-wrapper">
+                        <img src="images/mobile_app_mockup.png" alt="SWIIS Mobile App">
+                    </div>
+                    <h3>SWIIS Mobile App</h3>
+                    <p>A companion mobile application that enables remote monitoring, operational notifications, and
+                        easy
+                        access to reports and system status anytime and anywhere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-i18n="services.title">Our Services</h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">Advanced Technology for Smarter and More Efficient
+                Waste Management</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-3d">
+                        <div class="cube-container">
+                            <div class="cube">
+                                <div class="cube-face front">
+                                    <div class="icon">🤖</div>
+                                </div>
+                                <div class="cube-face back">
+                                    <div class="icon">⚡</div>
+                                </div>
+                                <div class="cube-face right">
+                                    <div class="icon">🎯</div>
+                                </div>
+                                <div class="cube-face left">
+                                    <div class="icon">📊</div>
+                                </div>
+                                <div class="cube-face top">
+                                    <div class="icon">♻️</div>
+                                </div>
+                                <div class="cube-face bottom">
+                                    <div class="icon">🌱</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 data-i18n="services.sorting">AI-Powered Sorting</h3>
+                    <p data-i18n="services.sortingDesc">Smart AI technology that transforms waste sorting into a faster
+                        and more accurate process.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-3d">
+                        <div class="pyramid-container">
+                            <div class="pyramid">
+                                <div class="pyramid-face front"></div>
+                                <div class="pyramid-face back"></div>
+                                <div class="pyramid-face left"></div>
+                                <div class="pyramid-face right"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 data-i18n="services.monitor">Real-Time Monitoring</h3>
+                    <p data-i18n="services.monitorDesc">Stay in control with live insights into waste capacity and
+                        system status.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-3d">
+                        <div class="sphere-container">
+                            <div class="sphere">
+                                <div class="sphere-ring"></div>
+                                <div class="sphere-ring"></div>
+                                <div class="sphere-ring"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 data-i18n="services.dashboardTitle">Dashboard & Reports</h3>
+                    <p data-i18n="services.dashboard">Actionable data and carbon insights designed for
+                        sustainability-driven decisions.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-3d">
+                        <div class="torus-container">
+                            <div class="torus">
+                                <div class="torus-ring"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 data-i18n="services.mobileTitle">SWIIS Mobile App</h3>
+                    <p data-i18n="services.mobile">Manage smart bins anytime, anywhere through a simple mobile
+                        interface.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-3d">
+                        <div class="cylinder-container">
+                            <div class="cylinder">
+                                <div class="cylinder-top"></div>
+                                <div class="cylinder-body"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 data-i18n="services.design">Eco-Friendly Design</h3>
+                    <p data-i18n="services.designDesc">Designed with sustainability at its core using eco-conscious
+                        materials and energy efficiency.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-3d">
+                        <div class="octahedron-container">
+                            <div class="octahedron">
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                                <div class="octa-face"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 data-i18n="services.iot">IoT Integration</h3>
+                    <p data-i18n="services.iotDesc">Seamless IoT connectivity for smarter control and optimized
+                        operations.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title" data-i18n="pricing.title">Pricing</h2>
+            <p class="section-subtitle" data-i18n="pricing.subtitle">Simple and Transparent Pricing</p>
+
+            <div class="pricing-container-centered">
+                <div class="pricing-box">
+                    <div class="pricing-header">
+                        <div class="price-large">
+                            <span class="currency">Rp</span> <span id="priceCount">0</span> <span class="million"
+                                data-i18n="pricing.million">Million</span>
+                        </div>
+                        <div class="price-unit" data-i18n="pricing.1unit">1 Smart Bin Unit</div>
+                    </div>
+
+                    <div class="pricing-divider"></div>
+
+                    <ul class="pricing-features-list">
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span data-i18n="services.sorting">AI-Powered Sorting</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span data-i18n="services.monitor">Real-Time Monitoring</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span data-i18n="services.dashboardTitle">Dashboard & Reports</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span data-i18n="services.mobileTitle">SWIIS Mobile App</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span data-i18n="pricing.support">Technical Support</span>
+                        </li>
+                        <li>
+                            <span class="check-icon">✓</span>
+                            <span data-i18n="pricing.setup">Setup & Installation</span>
+                        </li>
+                    </ul>
+
+                    <div class="pricing-footer">
+                        <button class="btn btn-order" onclick="openBiodataForm('1 Unit - Rp 24 Juta')"
+                            data-i18n="pricing.select">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+
+
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/swiis.id/?hl=en" aria-label="Instagram" class="social-icon"
+                            target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/+6281235187484?text=Hello,%20I'd%20like%20to%20order%20the%20SWIIS%20product"
+                            aria-label="WhatsApp" class="social-icon" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.017-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:swiis.business@gmail.com" aria-label="Email" class="social-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="map-preview">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Politeknik%20Negeri%20Semarang,%20Semarang,%20Jawa%20Tengah&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            title="Lokasi SWIIS" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+
+
+                <div class="footer-section">
+                    <h4 data-i18n="nav.products">Products</h4>
+                    <ul>
+                        <li><a href="#products" data-i18n="nav.products">Products</a></li>
+                        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer.company">Company</h4>
+                    <ul>
+                        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 SWIIS - Smart Waste Integrated Intelligence. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Biodata Form Modal -->
+    <div class="modal-overlay" id="biodataModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBiodataForm()">&times;</button>
+            <div class="modal-header">
+                <h2 data-i18n="form.title">Formulir Biodata</h2>
+                <p data-i18n="form.subtitle">Silakan lengkapi data berikut untuk melanjutkan pemesanan</p>
+                <div class="selected-package">
+                    <strong data-i18n="form.selected">Paket Terpilih:</strong> <span id="selectedPackage">-</span>
+                </div>
+            </div>
+            <form id="biodataForm" onsubmit="submitForm(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName" data-i18n="form.firstName">Nama Depan *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName" data-i18n="form.lastName">Nama Belakang *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email" data-i18n="form.email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone" data-i18n="form.phone">Nomor Telepon *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="company" data-i18n="form.company">Nama Perusahaan *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="position" data-i18n="form.position">Jabatan *</label>
+                    <input type="text" id="position" name="position" required>
+                </div>
+                <div class="form-group">
+                    <label for="address" data-i18n="form.address">Alamat Perusahaan *</label>
+                    <textarea id="address" name="address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="message" data-i18n="form.message">Pesan/Kebutuhan Tambahan</label>
+                    <textarea id="message" name="message"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeBiodataForm()"
+                        data-i18n="form.cancel">Batal</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="form.submit">Kirim</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
